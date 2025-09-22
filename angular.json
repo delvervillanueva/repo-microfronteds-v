@@ -1,0 +1,424 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "newProjectRoot": "projects",
+  "projects": {
+    "per-shortcuts-mf-wc-shell-development-scb": {
+      "projectType": "application",
+      "root": "projects/per-shortcuts-mf-wc-shell-development-scb",
+      "sourceRoot": "projects/per-shortcuts-mf-wc-shell-development-scb/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:browser",
+          "options": {
+            "outputPath": "dist/per-shortcuts-mf-wc-shell-development-scb",
+            "index": "projects/per-shortcuts-mf-wc-shell-development-scb/src/index.html",
+            "main": "projects/per-shortcuts-mf-wc-shell-development-scb/src/main.ts",
+            "polyfills": [],
+            "tsConfig": "projects/per-shortcuts-mf-wc-shell-development-scb/tsconfig.app.json",
+            "inlineStyleLanguage": "scss",
+            "assets": [
+              "projects/per-shortcuts-mf-wc-shell-development-scb/src/favicon.ico",
+              "projects/per-shortcuts-mf-wc-shell-development-scb/src/assets"
+            ],
+            "styles": [
+              "projects/per-shortcuts-mf-wc-shell-development-scb/src/styles.scss"
+            ],
+            "scripts": [],
+            "customWebpackConfig": {
+              "path": "projects/per-shortcuts-mf-wc-shell-development-scb/webpack.config.js"
+            },
+            "stylePreprocessorOptions": {
+              "includePaths": [
+                "projects/shared/ui/src/lib"
+              ]
+            }
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "2mb",
+                  "maximumError": "5mb"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "6kb",
+                  "maximumError": "10kb"
+                }
+              ],
+              "outputHashing": "all",
+              "customWebpackConfig": {
+                "path": "projects/per-shortcuts-mf-wc-shell-development-scb/webpack.prod.config.js"
+              }
+            },
+            "development": {
+              "buildOptimizer": false,
+              "optimization": false,
+              "vendorChunk": true,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "options": {
+            "browserTarget": "per-shortcuts-mf-wc-shell-development-scb:build",
+            "port": 4200
+          },
+          "configurations": {
+            "production": {
+              "browserTarget": "per-shortcuts-mf-wc-shell-development-scb:build:production"
+            },
+            "development": {
+              "browserTarget": "per-shortcuts-mf-wc-shell-development-scb:build:development"
+            }
+          },
+          "defaultConfiguration": "development"
+        }
+      }
+    },
+    "per-shortcuts-mf-wc-onboarding-development-scb": {
+      "projectType": "application",
+      "root": "projects/per-shortcuts-mf-wc-onboarding-development-scb",
+      "sourceRoot": "projects/per-shortcuts-mf-wc-onboarding-development-scb/src",
+      "prefix": "onboarding",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:browser",
+          "options": {
+            "outputPath": "dist/per-shortcuts-mf-wc-onboarding-development-scb",
+            "index": "projects/per-shortcuts-mf-wc-onboarding-development-scb/src/index.html",
+            "main": "projects/per-shortcuts-mf-wc-onboarding-development-scb/src/main.ts",
+            "polyfills": [],
+            "tsConfig": "projects/per-shortcuts-mf-wc-onboarding-development-scb/tsconfig.app.json",
+            "inlineStyleLanguage": "scss",
+            "assets": [
+              "projects/per-shortcuts-mf-wc-onboarding-development-scb/src/favicon.ico",
+              "projects/per-shortcuts-mf-wc-onboarding-development-scb/src/assets"
+            ],
+            "styles": [
+              "projects/per-shortcuts-mf-wc-onboarding-development-scb/src/styles.scss"
+            ],
+            "scripts": [],
+            "customWebpackConfig": {
+              "path": "projects/per-shortcuts-mf-wc-onboarding-development-scb/webpack.config.js"
+            },
+            "stylePreprocessorOptions": {
+              "includePaths": [
+                "projects/shared/ui/src/lib"
+              ]
+            }
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "2mb",
+                  "maximumError": "5mb"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "6kb",
+                  "maximumError": "10kb"
+                }
+              ],
+              "outputHashing": "all",
+              "customWebpackConfig": {
+                "path": "projects/per-shortcuts-mf-wc-onboarding-development-scb/webpack.prod.config.js"
+              }
+            },
+            "development": {
+              "buildOptimizer": false,
+              "optimization": false,
+              "vendorChunk": true,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "options": {
+            "browserTarget": "per-shortcuts-mf-wc-onboarding-development-scb:build",
+            "port": 4201
+          },
+          "configurations": {
+            "production": {
+              "browserTarget": "per-shortcuts-mf-wc-onboarding-development-scb:build:production"
+            },
+            "development": {
+              "browserTarget": "per-shortcuts-mf-wc-onboarding-development-scb:build:development"
+            }
+          },
+          "defaultConfiguration": "development"
+        }
+      }
+    },
+    "per-shortcuts-mf-wc-otp-development-scb": {
+      "projectType": "application",
+      "root": "projects/per-shortcuts-mf-wc-otp-development-scb",
+      "sourceRoot": "projects/per-shortcuts-mf-wc-otp-development-scb/src",
+      "prefix": "otp",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:browser",
+          "options": {
+            "outputPath": "dist/per-shortcuts-mf-wc-otp-development-scb",
+            "index": "projects/per-shortcuts-mf-wc-otp-development-scb/src/index.html",
+            "main": "projects/per-shortcuts-mf-wc-otp-development-scb/src/main.ts",
+            "polyfills": [],
+            "tsConfig": "projects/per-shortcuts-mf-wc-otp-development-scb/tsconfig.app.json",
+            "inlineStyleLanguage": "scss",
+            "assets": [
+              "projects/per-shortcuts-mf-wc-otp-development-scb/src/favicon.ico",
+              "projects/per-shortcuts-mf-wc-otp-development-scb/src/assets"
+            ],
+            "styles": [
+              "projects/per-shortcuts-mf-wc-otp-development-scb/src/styles.scss"
+            ],
+            "scripts": [],
+            "customWebpackConfig": {
+              "path": "projects/per-shortcuts-mf-wc-otp-development-scb/webpack.config.js"
+            },
+            "stylePreprocessorOptions": {
+              "includePaths": [
+                "projects/shared/ui/src/lib"
+              ]
+            }
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "2mb",
+                  "maximumError": "5mb"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "6kb",
+                  "maximumError": "10kb"
+                }
+              ],
+              "outputHashing": "all",
+              "customWebpackConfig": {
+                "path": "projects/per-shortcuts-mf-wc-otp-development-scb/webpack.prod.config.js"
+              }
+            },
+            "development": {
+              "buildOptimizer": false,
+              "optimization": false,
+              "vendorChunk": true,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "options": {
+            "browserTarget": "per-shortcuts-mf-wc-otp-development-scb:build",
+            "port": 4202
+          },
+          "configurations": {
+            "production": {
+              "browserTarget": "per-shortcuts-mf-wc-otp-development-scb:build:production"
+            },
+            "development": {
+              "browserTarget": "per-shortcuts-mf-wc-otp-development-scb:build:development"
+            }
+          },
+          "defaultConfiguration": "development"
+        }
+      }
+    },
+    "per-shortcuts-mf-wc-monitoring-development-scb": {
+      "projectType": "application",
+      "root": "projects/per-shortcuts-mf-wc-monitoring-development-scb",
+      "sourceRoot": "projects/per-shortcuts-mf-wc-monitoring-development-scb/src",
+      "prefix": "monitoring",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:browser",
+          "options": {
+            "outputPath": "dist/per-shortcuts-mf-wc-monitoring-development-scb",
+            "index": "projects/per-shortcuts-mf-wc-monitoring-development-scb/src/index.html",
+            "main": "projects/per-shortcuts-mf-wc-monitoring-development-scb/src/main.ts",
+            "polyfills": [],
+            "tsConfig": "projects/per-shortcuts-mf-wc-monitoring-development-scb/tsconfig.app.json",
+            "inlineStyleLanguage": "scss",
+            "assets": [
+              "projects/per-shortcuts-mf-wc-monitoring-development-scb/src/favicon.ico",
+              "projects/per-shortcuts-mf-wc-monitoring-development-scb/src/assets"
+            ],
+            "styles": [
+              "projects/per-shortcuts-mf-wc-monitoring-development-scb/src/styles.scss"
+            ],
+            "scripts": [],
+            "customWebpackConfig": {
+              "path": "projects/per-shortcuts-mf-wc-monitoring-development-scb/webpack.config.js"
+            },
+            "stylePreprocessorOptions": {
+              "includePaths": [
+                "projects/shared/ui/src/lib"
+              ]
+            }
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "2mb",
+                  "maximumError": "5mb"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "6kb",
+                  "maximumError": "10kb"
+                }
+              ],
+              "outputHashing": "all",
+              "customWebpackConfig": {
+                "path": "projects/per-shortcuts-mf-wc-monitoring-development-scb/webpack.prod.config.js"
+              }
+            },
+            "development": {
+              "buildOptimizer": false,
+              "optimization": false,
+              "vendorChunk": true,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "options": {
+            "browserTarget": "per-shortcuts-mf-wc-monitoring-development-scb:build",
+            "port": 4203
+          },
+          "configurations": {
+            "production": {
+              "browserTarget": "per-shortcuts-mf-wc-monitoring-development-scb:build:production"
+            },
+            "development": {
+              "browserTarget": "per-shortcuts-mf-wc-monitoring-development-scb:build:development"
+            }
+          },
+          "defaultConfiguration": "development"
+        }
+      }
+    },
+    "per-shortcuts-mf-wc-identity-development-scb": {
+      "projectType": "application",
+      "root": "projects/per-shortcuts-mf-wc-identity-development-scb",
+      "sourceRoot": "projects/per-shortcuts-mf-wc-identity-development-scb/src",
+      "prefix": "identity",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:browser",
+          "options": {
+            "outputPath": "dist/per-shortcuts-mf-wc-identity-development-scb",
+            "index": "projects/per-shortcuts-mf-wc-identity-development-scb/src/index.html",
+            "main": "projects/per-shortcuts-mf-wc-identity-development-scb/src/main.ts",
+            "polyfills": [],
+            "tsConfig": "projects/per-shortcuts-mf-wc-identity-development-scb/tsconfig.app.json",
+            "inlineStyleLanguage": "scss",
+            "assets": [
+              "projects/per-shortcuts-mf-wc-identity-development-scb/src/favicon.ico",
+              "projects/per-shortcuts-mf-wc-identity-development-scb/src/assets"
+            ],
+            "styles": [
+              "projects/per-shortcuts-mf-wc-identity-development-scb/src/styles.scss"
+            ],
+            "scripts": [],
+            "customWebpackConfig": {
+              "path": "projects/per-shortcuts-mf-wc-identity-development-scb/webpack.config.js"
+            },
+            "stylePreprocessorOptions": {
+              "includePaths": [
+                "projects/shared/ui/src/lib"
+              ]
+            }
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "2mb",
+                  "maximumError": "5mb"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "6kb",
+                  "maximumError": "10kb"
+                }
+              ],
+              "outputHashing": "all",
+              "customWebpackConfig": {
+                "path": "projects/per-shortcuts-mf-wc-identity-development-scb/webpack.prod.config.js"
+              }
+            },
+            "development": {
+              "buildOptimizer": false,
+              "optimization": false,
+              "vendorChunk": true,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "options": {
+            "browserTarget": "per-shortcuts-mf-wc-identity-development-scb:build",
+            "port": 4204
+          },
+          "configurations": {
+            "production": {
+              "browserTarget": "per-shortcuts-mf-wc-identity-development-scb:build:production"
+            },
+            "development": {
+              "browserTarget": "per-shortcuts-mf-wc-identity-development-scb:build:development"
+            }
+          },
+          "defaultConfiguration": "development"
+        }
+      }
+    },
+    "shared-ui": {
+      "projectType": "library",
+      "root": "projects/shared/ui",
+      "sourceRoot": "projects/shared/ui/src",
+      "prefix": "shared",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:ng-packagr",
+          "options": {
+            "project": "projects/shared/ui/ng-package.json",
+            "stylePreprocessorOptions": {
+              "includePaths": [
+                "projects/shared/ui/src/lib"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "cli": {
+    "analytics": false
+  }
+}

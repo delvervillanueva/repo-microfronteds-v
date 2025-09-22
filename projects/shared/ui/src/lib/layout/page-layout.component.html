@@ -1,0 +1,17 @@
+<section class="page-layout">
+  <header class="page-layout__header">
+    <div class="page-layout__headline">
+      <span *ngIf="badge" class="page-layout__badge">{{ badge }}</span>
+      <h1 class="page-layout__title">{{ title }}</h1>
+      <p *ngIf="description" class="page-layout__description">
+        {{ description }}
+      </p>
+    </div>
+    <div class="page-layout__actions">
+      <ng-content select="[page-actions]"></ng-content>
+    </div>
+  </header>
+  <div class="page-layout__content">
+    <ng-content></ng-content>
+  </div>
+</section>
