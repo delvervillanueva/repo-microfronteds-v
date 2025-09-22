@@ -1,0 +1,68 @@
+@use '../styles/tokens' as tokens;
+
+.page-layout {
+  background: linear-gradient(180deg, tokens.$color-surface, tokens.$color-surface-alt);
+  border-radius: tokens.$radius-lg;
+  box-shadow: tokens.$shadow-elevation;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  min-height: min(100%, 720px);
+  padding: 2.5rem 3rem;
+
+  &__header {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: space-between;
+  }
+
+  &__headline {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    max-width: 640px;
+  }
+
+  &__badge {
+    align-self: flex-start;
+    background: rgba(79, 70, 229, 0.12);
+    border-radius: 999px;
+    color: tokens.$color-primary;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    padding: 0.35rem 0.85rem;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    color: tokens.$color-text;
+    font-family: tokens.$font-family;
+    font-size: clamp(1.75rem, 2vw + 1rem, 2.75rem);
+    font-weight: 700;
+    margin: 0;
+  }
+
+  &__description {
+    color: tokens.$color-text-light;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: flex-end;
+    min-width: 12rem;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}

@@ -1,0 +1,20 @@
+ @use 'styles/tokens' as tokens;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: tokens.$font-family;
+  color: tokens.$color-text;
+  background-color: #eef1ff;
+}
+
+a {
+  color: inherit;
+}
+
+:root {
+  color-scheme: light;
+}

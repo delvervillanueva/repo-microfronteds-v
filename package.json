@@ -1,0 +1,51 @@
+{
+  "name": "campus-monitoring-microfrontends",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "start:shell": "ng serve per-shortcuts-mf-wc-shell-development-scb -c development",
+    "start:onboarding": "ng serve per-shortcuts-mf-wc-onboarding-development-scb -c development --port 4201",
+    "start:otp": "ng serve per-shortcuts-mf-wc-otp-development-scb -c development --port 4202",
+    "start:monitoring": "ng serve per-shortcuts-mf-wc-monitoring-development-scb -c development --port 4203",
+    "start:identity": "ng serve per-shortcuts-mf-wc-identity-development-scb -c development --port 4204",
+    "start": "concurrently \"npm run start:shell\" \"npm run start:onboarding\" \"npm run start:otp\" \"npm run start:monitoring\" \"npm run start:identity\"",
+    "build": "ng build per-shortcuts-mf-wc-shell-development-scb",
+    "build:all": "ng build per-shortcuts-mf-wc-onboarding-development-scb && ng build per-shortcuts-mf-wc-otp-development-scb && ng build per-shortcuts-mf-wc-monitoring-development-scb && ng build per-shortcuts-mf-wc-identity-development-scb && ng build per-shortcuts-mf-wc-shell-development-scb",
+    "lint": "ng lint"
+  },
+  "dependencies": {
+    "@angular/animations": "^17.3.12",
+    "@angular/common": "^17.3.12",
+    "@angular/compiler": "^17.3.12",
+    "@angular/core": "^17.3.12",
+    "@angular/forms": "^17.3.12",
+    "@angular/platform-browser": "^17.3.12",
+    "@angular/platform-browser-dynamic": "^17.3.12",
+    "@angular/router": "^17.3.12",
+    "rxjs": "~7.8.1",
+    "tslib": "^2.6.3",
+    "zone.js": "~0.14.6"
+  },
+  "devDependencies": {
+    "@angular-architects/module-federation": "^17.0.4",
+    "@angular-devkit/build-angular": "^17.3.8",
+    "@angular-eslint/builder": "^17.3.0",
+    "@angular-eslint/eslint-plugin": "^17.3.0",
+    "@angular-eslint/eslint-plugin-template": "^17.3.0",
+    "@angular-eslint/template-parser": "^17.3.0",
+    "@angular/cli": "^17.3.8",
+    "@angular/compiler-cli": "^17.3.12",
+    "@types/jasmine": "~5.1.4",
+    "@types/node": "^20.11.30",
+    "concurrently": "^8.2.2",
+    "eslint": "^8.57.0",
+    "jasmine-core": "~5.1.2",
+    "karma": "~6.4.3",
+    "karma-chrome-launcher": "~3.2.0",
+    "karma-coverage": "~2.2.0",
+    "karma-jasmine": "~5.1.0",
+    "karma-jasmine-html-reporter": "~2.1.0",
+    "sass": "^1.69.7",
+    "typescript": "~5.2.2"
+  }
+}

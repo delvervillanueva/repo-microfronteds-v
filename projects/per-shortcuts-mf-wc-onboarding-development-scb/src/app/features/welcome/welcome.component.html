@@ -1,0 +1,45 @@
+<shared-page-layout
+  class="welcome"
+  title="¡Hola familias!"
+  description="Supervisa la asistencia universitaria de tus hijos con datos en tiempo real y recordatorios automáticos."
+  badge="Paso 1"
+>
+  <div page-actions class="welcome__actions">
+    <shared-primary-button
+      label="Continuar con la verificación"
+      (pressed)="startGuidedFlow()"
+    ></shared-primary-button>
+  </div>
+
+  <section class="welcome__content">
+    <p class="welcome__intro">
+      Conecta la cuenta de tu hijo o hija para ver horarios, calificaciones y alertas inmediatas. Toda la información se
+      sincroniza con los sistemas de la universidad y se resguarda con estándares bancarios de seguridad.
+    </p>
+
+    <div class="welcome__highlights" aria-label="Indicadores destacados">
+      <shared-info-card
+        *ngFor="let highlight of highlights"
+        [title]="highlight.title"
+        [value]="highlight.value"
+        [caption]="highlight.caption"
+        [tone]="highlight.tone"
+      ></shared-info-card>
+    </div>
+
+    <article class="welcome__steps">
+      <h2 class="welcome__steps-title">¿Cómo funciona?</h2>
+      <ol class="welcome__steps-list">
+        <li class="welcome__steps-item">
+          Verificamos tu identidad mediante un código OTP enviado a tu correo o número telefónico registrado.
+        </li>
+        <li class="welcome__steps-item">
+          Configuras alertas personalizadas para entradas, salidas y ausencias de las clases inscritas.
+        </li>
+        <li class="welcome__steps-item">
+          Consulta el panel de asistencia en vivo y comparte reportes con otros tutores autorizados.
+        </li>
+      </ol>
+    </article>
+  </section>
+</shared-page-layout>

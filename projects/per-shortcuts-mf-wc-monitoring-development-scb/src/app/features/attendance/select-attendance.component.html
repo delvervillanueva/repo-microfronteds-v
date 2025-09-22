@@ -1,0 +1,38 @@
+<shared-page-layout
+  class="attendance"
+  title="Selecciona la materia que quieres monitorear"
+  description="Podrás ver la asistencia consolidada de cada clase y configurar notificaciones personalizadas."
+  badge="Paso 3"
+>
+  <div page-actions class="attendance__actions">
+    <shared-primary-button
+      label="Ver resumen"
+      [disabled]="!selectedCourse()"
+      (pressed)="continueToSummary()"
+    ></shared-primary-button>
+  </div>
+
+  <section class="attendance__content">
+    <p class="attendance__intro">
+      Elige una materia para revisar el detalle de asistencia de la semana. También puedes compartir el reporte con otro
+      tutor registrado desde el siguiente paso.
+    </p>
+
+    <div class="attendance__grid" role="list">
+      <article
+        *ngFor="let course of courses"
+        role="listitem"
+        class="attendance__card"
+        [class.attendance__card--selected]="selectedCourse()?.id === course.id"
+        (click)="selectCourse(course)"
+      >
+        <header class="attendance__card-header">
+          <h3 class="attendance__card-title">{{ course.name }}</h3>
+          <span class="attendance__card-rate">{{ course.attendanceRate }}% asistencia</span>
+        </header>
+        <p class="attendance__card-detail">{{ course.schedule }}</p>
+        <p class="attendance__card-lecturer">{{ course.lecturer }}</p>
+      </article>
+    </div>
+  </section>
+</shared-page-layout>

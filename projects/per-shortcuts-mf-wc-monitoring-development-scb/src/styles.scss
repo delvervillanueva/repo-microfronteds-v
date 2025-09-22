@@ -1,0 +1,7 @@
+ @use 'styles/tokens' as tokens;
+
+body {
+  margin: 0;
+  font-family: tokens.$font-family;
+  background-color: #eef1ff;
+}

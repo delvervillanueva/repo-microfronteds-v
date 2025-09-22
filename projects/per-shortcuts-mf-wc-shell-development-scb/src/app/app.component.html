@@ -1,0 +1,25 @@
+<shared-page-layout
+  class="shell-layout"
+  title="Plataforma de monitoreo académico"
+  description="Consulta el progreso, la asistencia y las alertas de tus hijos en un flujo guiado y seguro."
+  badge="Modo demo"
+>
+  <nav page-actions class="shell-layout__steps" aria-label="Progreso del acompañamiento">
+    <a
+      *ngFor="let step of steps"
+      [routerLink]="step.path"
+      routerLinkActive="shell-layout__step--active"
+      class="shell-layout__step"
+    >
+      <span class="shell-layout__step-bullet" aria-hidden="true"></span>
+      <span class="shell-layout__step-text">
+        <span class="shell-layout__step-label">{{ step.label }}</span>
+        <span class="shell-layout__step-description">{{ step.description }}</span>
+      </span>
+    </a>
+  </nav>
+
+  <section class="shell-layout__content">
+    <router-outlet></router-outlet>
+  </section>
+</shared-page-layout>

@@ -1,0 +1,35 @@
+<shared-page-layout
+  class="otp"
+  title="Verifica tu identidad"
+  description="Protegemos la información académica con doble factor de autenticación."
+  badge="Paso 2"
+>
+  <form class="otp__form" [formGroup]="otpForm" (ngSubmit)="validateOtp()">
+    <label class="otp__label" for="otp-code">Ingresa el código de 6 dígitos</label>
+    <input
+      id="otp-code"
+      type="text"
+      maxlength="6"
+      inputmode="numeric"
+      formControlName="code"
+      class="otp__input"
+      [class.otp__input--invalid]="otpForm.controls.code.invalid && otpForm.controls.code.touched"
+      autocomplete="one-time-code"
+      placeholder="000000"
+    />
+    <p class="otp__helper" [class.otp__helper--error]="status() === 'error'">
+      {{ helperMessage() }}
+    </p>
+
+    <div class="otp__actions">
+      <button type="button" class="otp__resend" (click)="resendCode()">
+        Reenviar código
+      </button>
+      <shared-primary-button
+        type="submit"
+        [label]="status() === 'validating' ? 'Validando...' : 'Continuar'"
+        [disabled]="status() === 'validating'"
+      ></shared-primary-button>
+    </div>
+  </form>
+</shared-page-layout>

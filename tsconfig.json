@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.base.json",
+  "files": [],
+  "references": [
+    { "path": "projects/per-shortcuts-mf-wc-shell-development-scb/tsconfig.app.json" },
+    { "path": "projects/per-shortcuts-mf-wc-onboarding-development-scb/tsconfig.app.json" },
+    { "path": "projects/per-shortcuts-mf-wc-otp-development-scb/tsconfig.app.json" },
+    { "path": "projects/per-shortcuts-mf-wc-monitoring-development-scb/tsconfig.app.json" },
+    { "path": "projects/per-shortcuts-mf-wc-identity-development-scb/tsconfig.app.json" },
+    { "path": "projects/shared/ui/tsconfig.lib.json" }
+  ]
+}

@@ -1,0 +1,40 @@
+<shared-page-layout
+  class="summary"
+  title="Resumen de asistencia"
+  description="Confirma el detalle de entradas registradas y comparte el reporte con otros tutores."
+  badge="Paso 4"
+>
+  <div page-actions class="summary__actions">
+    <shared-primary-button
+      label="Elegir otra materia"
+      (pressed)="backToSelection()"
+    ></shared-primary-button>
+  </div>
+
+  <section class="summary__header" *ngIf="course(); else emptyCourse">
+    <div class="summary__course">
+      <h2 class="summary__course-title">{{ course()?.name }}</h2>
+      <p class="summary__course-detail">{{ course()?.lecturer }}</p>
+      <p class="summary__course-detail">{{ course()?.schedule }}</p>
+    </div>
+    <div class="summary__indicator" [style.border-color]="statusColor()">
+      <span class="summary__indicator-value">{{ course()?.attendanceRate }}%</span>
+      <span class="summary__indicator-label">Asistencia del periodo</span>
+    </div>
+  </section>
+
+  <section class="summary__timeline" aria-label="Detalle de eventos de asistencia">
+    <h3 class="summary__timeline-title">Últimas entradas registradas</h3>
+    <ul class="summary__timeline-list">
+      <li class="summary__timeline-item" *ngFor="let event of timeline()">
+        <span class="summary__timeline-date">{{ event.date }}</span>
+        <span class="summary__timeline-status">{{ event.status }}</span>
+        <span class="summary__timeline-check">Ingreso: {{ event.checkIn }}</span>
+      </li>
+    </ul>
+  </section>
+</shared-page-layout>
+
+<ng-template #emptyCourse>
+  <p class="summary__empty">Selecciona una materia para ver su resumen.</p>
+</ng-template>

@@ -1,0 +1,48 @@
+<shared-page-layout
+  class="biometric"
+  title="Activa tu validación biométrica"
+  description="Añade una capa adicional de seguridad para que solo los tutores autorizados consulten la información académica."
+  badge="Paso 5"
+>
+  <div page-actions class="biometric__actions">
+    <shared-primary-button
+      label="Finalizar seguridad"
+      [disabled]="!isReady()"
+      (pressed)="completeSetup()"
+    ></shared-primary-button>
+  </div>
+
+  <section class="biometric__content">
+    <p class="biometric__intro">
+      Puedes activar uno o ambos métodos biométricos. Los datos capturados se almacenan de forma cifrada y solo se usan
+      para autenticar el acceso a la plataforma.
+    </p>
+
+    <div class="biometric__options">
+      <button
+        type="button"
+        class="biometric__option"
+        [class.biometric__option--active]="enableFaceId()"
+        (click)="toggleFaceId()"
+      >
+        <span class="biometric__option-title">Reconocimiento facial</span>
+        <span class="biometric__option-detail">Compatible con iOS, Android y navegadores con WebAuthn.</span>
+      </button>
+      <button
+        type="button"
+        class="biometric__option"
+        [class.biometric__option--active]="enableFingerprint()"
+        (click)="toggleFingerprint()"
+      >
+        <span class="biometric__option-title">Huella dactilar</span>
+        <span class="biometric__option-detail">Usa sensores integrados para accesos desde laptops y móviles.</span>
+      </button>
+    </div>
+
+    <ul class="biometric__tips">
+      <li class="biometric__tip">Puedes desactivar los métodos biométricos en cualquier momento desde el panel de ajustes.</li>
+      <li class="biometric__tip">Si tu dispositivo no soporta biometría, mantendremos la verificación por OTP como respaldo.</li>
+      <li class="biometric__tip">Recibirás un correo cada vez que un tutor se autentique correctamente.</li>
+    </ul>
+  </section>
+</shared-page-layout>
